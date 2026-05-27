@@ -5,8 +5,7 @@ class StackchanLed
   LED_DATA_PIN = 13
 
   # Left/right physical pixel index split (draft assumption — verify visually
-  # via rake r2p2:ble_control_smoke SIDE=left / SIDE=right and adjust if the
-  # physical wraparound differs).
+  # on device and adjust if the physical wraparound differs).
   LEFT_RANGE  = (0..5)
   RIGHT_RANGE = (6..11)
 

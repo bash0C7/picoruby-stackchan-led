@@ -22,7 +22,7 @@ require 'py32-io-expander'       # sibling gem, loaded separately
 - Do NOT use: `defined?`, `Hash#fetch`, `String#reverse`, `String#rjust`, inline `rescue`, `proc`, `lambda`
 - Do NOT use keyword argument shorthand (`key:` bare) in method calls — always `key: value` explicit
 - Keep method definitions simple; avoid patterns not validated against PicoRuby source
-- When uncertain, check `chiebukuro_query_ruby_knowledge` or inspect `/Users/bash/dev/src/github.com/picoruby/picoruby` directly
+- When uncertain, check `chiebukuro_query_ruby_knowledge` or inspect the PicoRuby source tree (https://github.com/picoruby/picoruby) directly
 
 ## Host test setup
 

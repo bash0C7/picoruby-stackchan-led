@@ -113,3 +113,7 @@ Then run `rake r2p2:setup` to regenerate `picogem_init.c`.
 bundle install
 bundle exec rake test
 ```
+
+## License
+
+MIT
