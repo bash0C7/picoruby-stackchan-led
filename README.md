@@ -47,9 +47,9 @@ led.brightness = 50                        # 50% brightness scaling
 
 Animation (4 modes: `:solid`, `:off`, `:blink`, `:breathing`):
 ```ruby
-led.animate_side(side: :both, r: 255, g: 0, b: 0, mode: :blink)
-led.animate_side(side: :left, r: 0, g: 255, b: 0, mode: :breathing)
-led.animate_side(side: :right, r: 0, g: 0, b: 255, mode: :solid)
+led.animate_side(:both,  255,   0,   0, :blink)     # both sides, red, blink
+led.animate_side(:left,    0, 255,   0, :breathing)  # left side, green, breathing
+led.animate_side(:right,   0,   0, 255, :solid)      # right side, blue, solid
 led.tick(now_ms)    # call each loop iteration with current timestamp (ms)
 ```
 
@@ -80,7 +80,7 @@ py32 = PY32IOExpander.new
 led  = StackchanLed.new(py32)
 
 # Solid green on both sides
-led.animate_side(side: :both, r: 0, g: 200, b: 0, mode: :solid)
+led.animate_side(:both, 0, 200, 0, :solid)
 
 # Main loop
 loop do
