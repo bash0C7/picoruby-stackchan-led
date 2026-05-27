@@ -1,7 +1,7 @@
-require "test/unit"
-
 # PicoRuby shim: 'py32-io-expander' is a runtime cross-gem; no-op the require under CRuby.
 $LOADED_FEATURES << "py32-io-expander" unless $LOADED_FEATURES.include?("py32-io-expander")
+
+require "test/unit"
 
 class FakePY32
   attr_reader :led_count_calls, :led_ram_calls, :refresh_calls,

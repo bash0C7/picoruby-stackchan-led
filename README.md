@@ -73,10 +73,16 @@ Constants:
 ## Usage Example
 
 ```ruby
-require 'py32-io-expander'
-require 'stackchan-led'
+require 'stackchan-led'  # auto-requires py32-io-expander
 
-py32 = PY32IOExpander.new
+i2c  = I2C.new(unit: :ESP32_I2C0, sda_pin: 12, scl_pin: 11, frequency: 400_000)
+py32 = PY32IOExpander.new(i2c)
+
+# Enable the PY32 VM_EN rail (GPIO 0) that powers the WS2812 LEDs, then settle.
+py32.set_direction(0, true)
+py32.digital_write(0, true)
+sleep_ms 200
+
 led  = StackchanLed.new(py32)
 
 # Solid green on both sides
